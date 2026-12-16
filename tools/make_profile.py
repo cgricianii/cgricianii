@@ -10,7 +10,7 @@ from pathlib import Path
 
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent
 (OUT / "assets" / "icons").mkdir(parents=True, exist_ok=True)
-PIX = json.load(open("Path(__file__).with_name("pixels.json")", encoding="utf-8"))
+PIX = json.load(open(Path(__file__).with_name("pixels.json"), encoding="utf-8"))
 
 LIGHT = dict(bg="#f5f1e8", border="#ded6c8", dot="#cdc4b3", ink="#2a2724", ink2="#5b554d", muted="#8a8378",
              moss="#586f55", sage="#8ea587", sage2="#c2d0ba", blush="#c2958b", blush2="#f0dfd9", node="#fbf9f4",
